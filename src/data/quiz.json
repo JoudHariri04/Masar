@@ -1,0 +1,451 @@
+[
+  {
+    "id": "q1",
+    "text": {
+      "en": "It's a free weekend. Which plan sounds best?",
+      "ar": "عندك عطلة نهاية أسبوع فاضية. أي خطة تعجبك أكثر؟"
+    },
+    "options": [
+      {
+        "en": "Solve a tricky puzzle or logic game",
+        "ar": "أحل لغزاً أو لعبة منطق صعبة",
+        "points": {
+          "cs": 3
+        }
+      },
+      {
+        "en": "Set up the home Wi-Fi and fix everyone's devices",
+        "ar": "أضبط شبكة الواي فاي في البيت وأصلح أجهزة الجميع",
+        "points": {
+          "it": 3
+        }
+      },
+      {
+        "en": "Plan a small business idea and work out the numbers",
+        "ar": "أخطط لفكرة مشروع صغير وأحسب أرقامه",
+        "points": {
+          "is": 3
+        }
+      },
+      {
+        "en": "Watch a documentary about a famous hack",
+        "ar": "أشاهد وثائقياً عن عملية اختراق شهيرة",
+        "points": {
+          "cyber": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "q2",
+    "text": {
+      "en": "How do you feel about math?",
+      "ar": "ما شعورك تجاه الرياضيات؟"
+    },
+    "options": [
+      {
+        "en": "I love it, the harder the better",
+        "ar": "أحبها، وكلما صعبت كان أفضل",
+        "points": {
+          "cs": 3,
+          "cyber": 1
+        }
+      },
+      {
+        "en": "It's fine when it's practical",
+        "ar": "لا بأس بها إن كانت عملية",
+        "points": {
+          "it": 2,
+          "cyber": 2
+        }
+      },
+      {
+        "en": "I prefer statistics and business numbers",
+        "ar": "أفضّل الإحصاء وأرقام الأعمال",
+        "points": {
+          "is": 3
+        }
+      },
+      {
+        "en": "I'd rather avoid it when I can",
+        "ar": "أفضّل تجنبها قدر الإمكان",
+        "points": {
+          "it": 1,
+          "is": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "q3",
+    "text": {
+      "en": "A website is really slow. What's your first thought?",
+      "ar": "موقع إلكتروني بطيء جداً. ما أول ما يخطر ببالك؟"
+    },
+    "options": [
+      {
+        "en": "The code must be doing something inefficient",
+        "ar": "لا بد أن الكود يعمل بطريقة غير فعالة",
+        "points": {
+          "cs": 3
+        }
+      },
+      {
+        "en": "Maybe the server or network is overloaded",
+        "ar": "ربما الخادم أو الشبكة عليهما ضغط كبير",
+        "points": {
+          "it": 3
+        }
+      },
+      {
+        "en": "How much is this costing the company in lost customers?",
+        "ar": "كم يخسر صاحب الموقع من عملاء بسبب هذا؟",
+        "points": {
+          "is": 3
+        }
+      },
+      {
+        "en": "Could it be under attack?",
+        "ar": "هل يمكن أنه يتعرض لهجوم؟",
+        "points": {
+          "cyber": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "q4",
+    "text": {
+      "en": "In a group project, you usually end up...",
+      "ar": "في المشاريع الجماعية، غالباً ما تكون..."
+    },
+    "options": [
+      {
+        "en": "Building the hardest technical part",
+        "ar": "من يبني الجزء التقني الأصعب",
+        "points": {
+          "cs": 3
+        }
+      },
+      {
+        "en": "Making the tools and setup work for everyone",
+        "ar": "من يجعل الأدوات والإعدادات تعمل للجميع",
+        "points": {
+          "it": 3
+        }
+      },
+      {
+        "en": "Organizing the team and the deadlines",
+        "ar": "من ينظم الفريق والمواعيد",
+        "points": {
+          "is": 3
+        }
+      },
+      {
+        "en": "Checking for mistakes nobody else noticed",
+        "ar": "من يكتشف الأخطاء التي لم يلاحظها أحد",
+        "points": {
+          "cyber": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "q5",
+    "text": {
+      "en": "Which job title sounds the coolest?",
+      "ar": "أي مسمى وظيفي يبدو الأروع؟"
+    },
+    "options": [
+      {
+        "en": "AI Engineer",
+        "ar": "مهندس ذكاء اصطناعي",
+        "points": {
+          "cs": 3
+        }
+      },
+      {
+        "en": "Cloud Architect",
+        "ar": "معماري سحابي",
+        "points": {
+          "it": 3
+        }
+      },
+      {
+        "en": "Business Intelligence Analyst",
+        "ar": "محلل ذكاء أعمال",
+        "points": {
+          "is": 3
+        }
+      },
+      {
+        "en": "Penetration Tester",
+        "ar": "مختبر اختراق",
+        "points": {
+          "cyber": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "q6",
+    "text": {
+      "en": "Which app would you most like to build?",
+      "ar": "أي تطبيق تتمنى أن تبنيه؟"
+    },
+    "options": [
+      {
+        "en": "A game with smart computer opponents",
+        "ar": "لعبة فيها خصوم أذكياء يتحكم بهم الحاسب",
+        "points": {
+          "cs": 3
+        }
+      },
+      {
+        "en": "A smooth app that's a joy to use",
+        "ar": "تطبيق سلس وممتع في الاستخدام",
+        "points": {
+          "it": 3
+        }
+      },
+      {
+        "en": "A system that helps a hospital run better",
+        "ar": "نظام يساعد مستشفى على العمل بشكل أفضل",
+        "points": {
+          "is": 3
+        }
+      },
+      {
+        "en": "A tool that detects scam messages",
+        "ar": "أداة تكتشف رسائل الاحتيال",
+        "points": {
+          "cyber": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "q7",
+    "text": {
+      "en": "How do you prefer to learn?",
+      "ar": "كيف تفضّل أن تتعلم؟"
+    },
+    "options": [
+      {
+        "en": "Understand the theory first, then apply",
+        "ar": "أفهم النظرية أولاً ثم أطبّق",
+        "points": {
+          "cs": 3
+        }
+      },
+      {
+        "en": "Hands-on, trying things until they work",
+        "ar": "بالتجربة العملية حتى ينجح الأمر",
+        "points": {
+          "it": 2,
+          "cyber": 2
+        }
+      },
+      {
+        "en": "Through real-life examples and case studies",
+        "ar": "من خلال أمثلة واقعية ودراسات حالة",
+        "points": {
+          "is": 3
+        }
+      },
+      {
+        "en": "By taking things apart to see how they work",
+        "ar": "بتفكيك الأشياء لأرى كيف تعمل",
+        "points": {
+          "cyber": 2,
+          "cs": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "q8",
+    "text": {
+      "en": "Pick the course name that makes you most curious.",
+      "ar": "اختر اسم المقرر الذي يثير فضولك أكثر."
+    },
+    "options": [
+      {
+        "en": "Compiler Construction",
+        "ar": "بناء المترجمات",
+        "points": {
+          "cs": 3
+        }
+      },
+      {
+        "en": "Networks Administration",
+        "ar": "إدارة الشبكات",
+        "points": {
+          "it": 3
+        }
+      },
+      {
+        "en": "Data Warehousing and Mining",
+        "ar": "مستودعات البيانات والتنقيب فيها",
+        "points": {
+          "is": 3
+        }
+      },
+      {
+        "en": "Digital Forensics",
+        "ar": "الأدلة الجنائية الرقمية",
+        "points": {
+          "cyber": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "q9",
+    "text": {
+      "en": "How much do you want to work with people vs. machines?",
+      "ar": "إلى أي حد تريد العمل مع الناس مقارنة بالأجهزة؟"
+    },
+    "options": [
+      {
+        "en": "Mostly deep focus on my own code",
+        "ar": "غالباً تركيز عميق على الكود الخاص بي",
+        "points": {
+          "cs": 3
+        }
+      },
+      {
+        "en": "A mix: systems plus helping users",
+        "ar": "مزيج: أنظمة ومساعدة المستخدمين",
+        "points": {
+          "it": 3
+        }
+      },
+      {
+        "en": "Mostly people: clients, teams, managers",
+        "ar": "غالباً الناس: عملاء وفرق ومدراء",
+        "points": {
+          "is": 3
+        }
+      },
+      {
+        "en": "A small team on high-stakes missions",
+        "ar": "فريق صغير في مهام حساسة",
+        "points": {
+          "cyber": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "text": {
+      "en": "Which headline would you click first?",
+      "ar": "أي عنوان خبر ستضغط عليه أولاً؟"
+    },
+    "options": [
+      {
+        "en": "New AI model beats humans at math olympiad",
+        "ar": "نموذج ذكاء اصطناعي جديد يتفوق على البشر في أولمبياد الرياضيات",
+        "points": {
+          "cs": 3
+        }
+      },
+      {
+        "en": "Saudi Arabia opens a giant new data center",
+        "ar": "السعودية تفتتح مركز بيانات عملاقاً جديداً",
+        "points": {
+          "it": 3
+        }
+      },
+      {
+        "en": "How one app grew a local brand into a giant",
+        "ar": "كيف حوّل تطبيق علامة تجارية محلية إلى عملاق",
+        "points": {
+          "is": 3
+        }
+      },
+      {
+        "en": "Major bank stops a cyberattack in minutes",
+        "ar": "بنك كبير يوقف هجوماً سيبرانياً خلال دقائق",
+        "points": {
+          "cyber": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "text": {
+      "en": "Something broke and nobody knows why. You...",
+      "ar": "تعطل شيء ولا أحد يعرف السبب. أنت..."
+    },
+    "options": [
+      {
+        "en": "Trace the logic step by step until I find the bug",
+        "ar": "أتتبع المنطق خطوة بخطوة حتى أجد الخطأ",
+        "points": {
+          "cs": 3
+        }
+      },
+      {
+        "en": "Restart, check cables and settings, test again",
+        "ar": "أعيد التشغيل وأفحص الكابلات والإعدادات وأجرّب مجدداً",
+        "points": {
+          "it": 3
+        }
+      },
+      {
+        "en": "Ask who's affected and what they need right now",
+        "ar": "أسأل من المتأثر وما الذي يحتاجه الآن",
+        "points": {
+          "is": 3
+        }
+      },
+      {
+        "en": "Check the logs to see who did what and when",
+        "ar": "أفحص السجلات لأعرف من فعل ماذا ومتى",
+        "points": {
+          "cyber": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "text": {
+      "en": "Ten years from now, you'd love to be...",
+      "ar": "بعد عشر سنوات، تتمنى أن تكون..."
+    },
+    "options": [
+      {
+        "en": "Inventing technology nobody has built yet",
+        "ar": "تخترع تقنية لم يبنها أحد بعد",
+        "points": {
+          "cs": 3
+        }
+      },
+      {
+        "en": "Running the tech behind a huge organization",
+        "ar": "تدير التقنية خلف منشأة ضخمة",
+        "points": {
+          "it": 3
+        }
+      },
+      {
+        "en": "Leading digital transformation as a manager",
+        "ar": "تقود التحول الرقمي كمدير",
+        "points": {
+          "is": 3
+        }
+      },
+      {
+        "en": "Protecting the country's critical systems",
+        "ar": "تحمي الأنظمة الحيوية للوطن",
+        "points": {
+          "cyber": 3
+        }
+      }
+    ]
+  }
+]

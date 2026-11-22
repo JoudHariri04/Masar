@@ -1,0 +1,393 @@
+[
+  {
+    "id": "cs",
+    "name": {
+      "en": "Computer Science",
+      "ar": "علوم الحاسبات"
+    },
+    "short": {
+      "en": "CS",
+      "ar": "علوم"
+    },
+    "tagline": {
+      "en": "How computers think, and how to make them think better.",
+      "ar": "كيف يفكر الحاسب، وكيف تجعله يفكر بشكل أفضل."
+    },
+    "about": {
+      "en": "The oldest department in FCIT, ABET-accredited. CS balances theory and practice: algorithms, programming languages, operating systems, compilers and artificial intelligence. It has the most math of the four majors.",
+      "ar": "أقدم أقسام الكلية، وبرنامجه معتمد من ABET. يجمع بين النظرية والتطبيق: الخوارزميات ولغات البرمجة وأنظمة التشغيل والمترجمات والذكاء الاصطناعي. وهو أكثر التخصصات الأربعة اعتماداً على الرياضيات."
+    },
+    "youllLove": {
+      "en": [
+        "Solving puzzles and logic problems",
+        "Understanding how things work under the hood",
+        "Math that actually does something",
+        "Building smart programs and AI"
+      ],
+      "ar": [
+        "حل الألغاز والمسائل المنطقية",
+        "فهم كيف تعمل الأشياء من الداخل",
+        "رياضيات لها استخدام حقيقي",
+        "بناء برامج ذكية وذكاء اصطناعي"
+      ]
+    },
+    "heads": {
+      "en": "Expect a lot of math (Calculus II, Applied Probability) and theory-heavy courses.",
+      "ar": "توقّع رياضيات كثيرة (تفاضل وتكامل 2، الاحتمالات التطبيقية) ومقررات نظرية."
+    },
+    "courses": [
+      {
+        "code": "CPCS-223",
+        "en": "Analysis & Design of Algorithms",
+        "ar": "تحليل وتصميم الخوارزميات"
+      },
+      {
+        "code": "CPCS-324",
+        "en": "Algorithms & Data Structures II",
+        "ar": "الخوارزميات وهياكل البيانات 2"
+      },
+      {
+        "code": "CPCS-331",
+        "en": "Artificial Intelligence I",
+        "ar": "الذكاء الاصطناعي 1"
+      },
+      {
+        "code": "CPCS-361",
+        "en": "Operating Systems I",
+        "ar": "أنظمة التشغيل 1"
+      },
+      {
+        "code": "CPCS-302",
+        "en": "Compiler Construction",
+        "ar": "بناء المترجمات"
+      },
+      {
+        "code": "CPCS-301",
+        "en": "Programming Languages",
+        "ar": "لغات البرمجة"
+      },
+      {
+        "code": "CPCS-211",
+        "en": "Digital Logic Design",
+        "ar": "تصميم المنطق الرقمي"
+      },
+      {
+        "code": "CPCS-391",
+        "en": "Computer Graphics I",
+        "ar": "رسومات الحاسب 1"
+      }
+    ],
+    "careers": {
+      "en": [
+        "Software Engineer",
+        "Machine Learning Engineer",
+        "AI Software Engineer",
+        "Computer Vision Engineer",
+        "Data Scientist",
+        "Mobile App Developer",
+        "Systems Engineer"
+      ],
+      "ar": [
+        "مهندس برمجيات",
+        "مهندس تعلم آلة",
+        "مهندس برمجيات ذكاء اصطناعي",
+        "مهندس رؤية حاسوبية",
+        "عالم بيانات",
+        "مطور تطبيقات جوال",
+        "مهندس أنظمة"
+      ]
+    },
+    "source": "https://kau.edu.sa/programs/bachelor-of-science-in-computer-science-280"
+  },
+  {
+    "id": "it",
+    "name": {
+      "en": "Information Technology",
+      "ar": "تقنية المعلومات"
+    },
+    "short": {
+      "en": "IT",
+      "ar": "تقنية"
+    },
+    "tagline": {
+      "en": "Build, connect and run the technology people use every day.",
+      "ar": "ابنِ واربط وشغّل التقنية التي يستخدمها الناس كل يوم."
+    },
+    "about": {
+      "en": "ABET-accredited and hands-on. IT focuses on computer networks, databases, web applications and human-computer interaction. You learn to design, run and secure an organization's technology and support the people who use it.",
+      "ar": "برنامج معتمد من ABET ويركز على التطبيق العملي: شبكات الحاسب وقواعد البيانات وتطبيقات الويب والتفاعل بين الإنسان والحاسب. تتعلم كيف تصمم تقنية المنشأة وتشغّلها وتحميها، وتدعم من يستخدمها."
+    },
+    "youllLove": {
+      "en": [
+        "Setting up networks and systems",
+        "Building websites and apps people use",
+        "Designing good user experiences",
+        "Fixing things when they break"
+      ],
+      "ar": [
+        "إعداد الشبكات والأنظمة",
+        "بناء مواقع وتطبيقات يستخدمها الناس",
+        "تصميم تجربة مستخدم ممتعة",
+        "إصلاح الأشياء حين تتعطل"
+      ]
+    },
+    "heads": {
+      "en": "Less theory than CS, but you need patience for configuration and troubleshooting.",
+      "ar": "نظرية أقل من علوم الحاسبات، لكنك تحتاج صبراً على الإعدادات وحل المشكلات."
+    },
+    "courses": [
+      {
+        "code": "CPIT-370",
+        "en": "Computer Networks",
+        "ar": "شبكات الحاسب"
+      },
+      {
+        "code": "CPIT-470",
+        "en": "Networks Administration",
+        "ar": "إدارة الشبكات"
+      },
+      {
+        "code": "CPIT-345",
+        "en": "Database Administration",
+        "ar": "إدارة قواعد البيانات"
+      },
+      {
+        "code": "CPIT-405",
+        "en": "Internet Applications",
+        "ar": "تطبيقات الإنترنت"
+      },
+      {
+        "code": "CPIT-425",
+        "en": "Information Security",
+        "ar": "أمن المعلومات"
+      },
+      {
+        "code": "CPIT-280",
+        "en": "Human-Computer Interaction",
+        "ar": "التفاعل بين الإنسان والحاسب"
+      },
+      {
+        "code": "CPIT-252",
+        "en": "Software Design Patterns",
+        "ar": "أنماط تصميم البرمجيات"
+      },
+      {
+        "code": "CPIT-380",
+        "en": "Multimedia Technologies",
+        "ar": "تقنيات الوسائط المتعددة"
+      }
+    ],
+    "careers": {
+      "en": [
+        "Network Engineer",
+        "Cloud Solutions Architect",
+        "Web Developer",
+        "UX Designer",
+        "Database Administrator",
+        "Cybersecurity Specialist",
+        "Game Developer"
+      ],
+      "ar": [
+        "مهندس شبكات",
+        "معماري حلول سحابية",
+        "مطور ويب",
+        "مصمم تجربة مستخدم",
+        "مدير قواعد بيانات",
+        "أخصائي أمن سيبراني",
+        "مطور ألعاب"
+      ]
+    },
+    "source": "https://kau.edu.sa/programs/bachelor-of-science-in-information-technology-276"
+  },
+  {
+    "id": "is",
+    "name": {
+      "en": "Information Systems",
+      "ar": "نظم المعلومات"
+    },
+    "short": {
+      "en": "IS",
+      "ar": "نظم"
+    },
+    "tagline": {
+      "en": "Where technology meets business decisions.",
+      "ar": "حيث تلتقي التقنية بقرارات الأعمال."
+    },
+    "about": {
+      "en": "IS mixes a computing foundation with business: management, marketing and accounting sit next to databases, systems analysis and data mining. You learn how organizations use information to run and make decisions.",
+      "ar": "يمزج بين أساس حاسوبي وعلوم الأعمال: الإدارة والتسويق والمحاسبة بجانب قواعد البيانات وتحليل النظم والتنقيب في البيانات. تتعلم كيف تستخدم المنشآت المعلومات في عملها واتخاذ قراراتها."
+    },
+    "youllLove": {
+      "en": [
+        "Finding stories in data",
+        "Improving how a business works",
+        "Talking to people to understand their needs",
+        "Planning and leading projects"
+      ],
+      "ar": [
+        "اكتشاف القصص داخل البيانات",
+        "تحسين طريقة عمل المنشأة",
+        "التحدث مع الناس لفهم احتياجاتهم",
+        "تخطيط المشاريع وقيادتها"
+      ]
+    },
+    "heads": {
+      "en": "You'll still program, but you'll also take business courses like accounting and marketing.",
+      "ar": "ستبرمج أيضاً، لكنك ستدرس مقررات أعمال مثل المحاسبة والتسويق."
+    },
+    "courses": [
+      {
+        "code": "CPIS-351",
+        "en": "IS Analysis & Architecture Design",
+        "ar": "تحليل نظم المعلومات وتصميم معماريتها"
+      },
+      {
+        "code": "CPIS-342",
+        "en": "Data Warehousing and Mining",
+        "ar": "مستودعات البيانات والتنقيب فيها"
+      },
+      {
+        "code": "CPIS-240",
+        "en": "Database Management Systems I",
+        "ar": "نظم إدارة قواعد البيانات 1"
+      },
+      {
+        "code": "CPIS-380",
+        "en": "Introduction to E-Business Systems",
+        "ar": "مقدمة في نظم الأعمال الإلكترونية"
+      },
+      {
+        "code": "CPIS-434",
+        "en": "IS Strategies and Policies",
+        "ar": "استراتيجيات وسياسات نظم المعلومات"
+      },
+      {
+        "code": "CPIS-357",
+        "en": "Software Quality and Testing",
+        "ar": "جودة البرمجيات واختبارها"
+      },
+      {
+        "code": "BUS-230",
+        "en": "Principles of Management",
+        "ar": "مبادئ الإدارة"
+      },
+      {
+        "code": "MRKT-260",
+        "en": "Principles of Marketing",
+        "ar": "مبادئ التسويق"
+      }
+    ],
+    "careers": {
+      "en": [
+        "Systems Analyst",
+        "Business Intelligence Specialist",
+        "IT Consultant",
+        "Information Systems Manager",
+        "ERP Consultant",
+        "Data Analyst",
+        "Project Manager"
+      ],
+      "ar": [
+        "محلل نظم",
+        "أخصائي ذكاء أعمال",
+        "مستشار تقنية معلومات",
+        "مدير نظم معلومات",
+        "مستشار أنظمة ERP",
+        "محلل بيانات",
+        "مدير مشاريع"
+      ]
+    },
+    "source": "https://kau.edu.sa/programs/bachelor-of-science-in-information-systems-278"
+  },
+  {
+    "id": "cyber",
+    "name": {
+      "en": "Cybersecurity",
+      "ar": "الأمن السيبراني"
+    },
+    "short": {
+      "en": "Cyber",
+      "ar": "سيبراني"
+    },
+    "isNew": true,
+    "tagline": {
+      "en": "Think like an attacker. Defend like a pro.",
+      "ar": "فكّر كالمهاجم، ودافع كالمحترف."
+    },
+    "about": {
+      "en": "FCIT's newest department, established in 1447 AH. It trains specialists to protect systems and digital infrastructure, with a focus on cyber defense, digital forensics, cryptography and network security, plus practical training.",
+      "ar": "أحدث أقسام الكلية، أُنشئ عام 1447هـ. يؤهل متخصصين لحماية الأنظمة والبنية التحتية الرقمية، مع تركيز على الدفاع السيبراني والأدلة الجنائية الرقمية والتشفير وأمن الشبكات، إلى جانب التدريب العملي."
+    },
+    "youllLove": {
+      "en": [
+        "Finding hidden flaws others miss",
+        "Puzzles, codes and investigations",
+        "Learning how attacks really work",
+        "Protecting people and systems"
+      ],
+      "ar": [
+        "اكتشاف ثغرات لا يلاحظها غيرك",
+        "الألغاز والشفرات والتحقيقات",
+        "فهم كيف تحدث الهجمات فعلاً",
+        "حماية الناس والأنظمة"
+      ]
+    },
+    "heads": {
+      "en": "The field changes fast, so you'll keep learning long after graduation. The full study plan isn't published online yet.",
+      "ar": "المجال يتغير بسرعة، لذا ستستمر في التعلم بعد التخرج. الخطة الدراسية الكاملة لم تُنشر على الإنترنت بعد."
+    },
+    "courses": [
+      {
+        "code": "",
+        "en": "Cyber Defense",
+        "ar": "الدفاع السيبراني"
+      },
+      {
+        "code": "",
+        "en": "Digital Forensics",
+        "ar": "الأدلة الجنائية الرقمية"
+      },
+      {
+        "code": "",
+        "en": "Cryptography",
+        "ar": "التشفير"
+      },
+      {
+        "code": "",
+        "en": "Network Security",
+        "ar": "أمن الشبكات"
+      },
+      {
+        "code": "",
+        "en": "Incident Response",
+        "ar": "الاستجابة للحوادث"
+      },
+      {
+        "code": "",
+        "en": "Security Auditing",
+        "ar": "التدقيق الأمني"
+      }
+    ],
+    "careers": {
+      "en": [
+        "Cybersecurity Analyst",
+        "Penetration Tester",
+        "Incident Response Analyst",
+        "Digital Forensics Investigator",
+        "Cloud Security Engineer",
+        "Threat Intelligence Analyst",
+        "Security Consultant"
+      ],
+      "ar": [
+        "محلل أمن سيبراني",
+        "مختبر اختراق",
+        "محلل استجابة للحوادث",
+        "محقق أدلة جنائية رقمية",
+        "مهندس أمن سحابي",
+        "محلل استخبارات تهديدات",
+        "مستشار أمني"
+      ]
+    },
+    "source": "https://kau.edu.sa/programs/bachelor-of-science-in-cybersecurity-584"
+  }
+]

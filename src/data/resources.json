@@ -1,0 +1,736 @@
+[
+  {
+    "id": "cs50x",
+    "url": "https://cs50.harvard.edu/x/",
+    "majors": [
+      "cs",
+      "it",
+      "is",
+      "cyber"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "CS50x by Harvard",
+      "ar": "CS50x من هارفارد"
+    },
+    "desc": {
+      "en": "The world's most famous intro to computer science. Free lectures, problem sets and a free certificate.",
+      "ar": "أشهر مقدمة في علوم الحاسب في العالم. محاضرات وتمارين مجانية مع شهادة مجانية."
+    }
+  },
+  {
+    "id": "roadmap",
+    "url": "https://roadmap.sh",
+    "majors": [
+      "cs",
+      "it",
+      "is",
+      "cyber"
+    ],
+    "type": "tool",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "roadmap.sh",
+      "ar": "roadmap.sh"
+    },
+    "desc": {
+      "en": "Step-by-step learning maps for careers like backend, DevOps, cybersecurity and data analyst.",
+      "ar": "خرائط تعلم خطوة بخطوة لمسارات مثل تطوير الخلفية وDevOps والأمن السيبراني وتحليل البيانات."
+    }
+  },
+  {
+    "id": "satr",
+    "url": "https://satr.codes",
+    "majors": [
+      "cs",
+      "it",
+      "is",
+      "cyber"
+    ],
+    "type": "course",
+    "lang": "ar",
+    "level": "beginner",
+    "title": {
+      "en": "Satr (by Tuwaiq Academy)",
+      "ar": "منصة سطر من أكاديمية طويق"
+    },
+    "desc": {
+      "en": "Free Arabic courses with certificates: programming, cybersecurity, Power BI, data analysis and more.",
+      "ar": "دورات عربية مجانية بشهادات: البرمجة والأمن السيبراني وPower BI وتحليل البيانات وغيرها."
+    }
+  },
+  {
+    "id": "tuwaiq",
+    "url": "https://tuwaiq.edu.sa",
+    "majors": [
+      "cs",
+      "it",
+      "is",
+      "cyber"
+    ],
+    "type": "program",
+    "lang": "ar",
+    "level": "intermediate",
+    "title": {
+      "en": "Tuwaiq Academy bootcamps",
+      "ar": "معسكرات أكاديمية طويق"
+    },
+    "desc": {
+      "en": "Saudi tech bootcamps open to university students, in Riyadh and online. Registration is free.",
+      "ar": "معسكرات تقنية سعودية مفتوحة لطلاب الجامعات، حضورياً في الرياض وعن بُعد. التسجيل مجاني."
+    }
+  },
+  {
+    "id": "elzero",
+    "url": "https://www.youtube.com/@ElzeroWebSchool",
+    "majors": [
+      "cs",
+      "it"
+    ],
+    "type": "video",
+    "lang": "ar",
+    "level": "beginner",
+    "title": {
+      "en": "Elzero Web School",
+      "ar": "Elzero Web School"
+    },
+    "desc": {
+      "en": "Huge Arabic YouTube library: HTML, CSS, JavaScript, Python, C++ and more, from zero.",
+      "ar": "مكتبة يوتيوب عربية ضخمة: HTML وCSS وJavaScript وPython وC++ وغيرها من الصفر."
+    }
+  },
+  {
+    "id": "adelnasim",
+    "url": "https://www.youtube.com/@AdelNasim",
+    "majors": [
+      "cs"
+    ],
+    "type": "video",
+    "lang": "ar",
+    "level": "beginner",
+    "title": {
+      "en": "Adel Nasim",
+      "ar": "عادل نسيم"
+    },
+    "desc": {
+      "en": "Arabic courses on C++ and Data Structures, great before CPCS-204.",
+      "ar": "دورات عربية في C++ وهياكل البيانات، ممتازة قبل مقرر CPCS-204."
+    }
+  },
+  {
+    "id": "edraak",
+    "url": "https://www.edraak.org",
+    "majors": [
+      "cs",
+      "it",
+      "is"
+    ],
+    "type": "course",
+    "lang": "ar",
+    "level": "beginner",
+    "title": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "desc": {
+      "en": "Arabic online course platform with free courses in computing and digital skills.",
+      "ar": "منصة دورات عربية فيها دورات مجانية في الحوسبة والمهارات الرقمية."
+    }
+  },
+  {
+    "id": "freecodecamp",
+    "url": "https://www.freecodecamp.org",
+    "majors": [
+      "cs",
+      "it",
+      "is"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "freeCodeCamp",
+      "ar": "freeCodeCamp"
+    },
+    "desc": {
+      "en": "Free interactive certifications in web design, JavaScript, Python and data analysis.",
+      "ar": "شهادات تفاعلية مجانية في تصميم الويب وJavaScript وPython وتحليل البيانات."
+    }
+  },
+  {
+    "id": "visualgo",
+    "url": "https://visualgo.net",
+    "majors": [
+      "cs"
+    ],
+    "type": "tool",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "VisuAlgo",
+      "ar": "VisuAlgo"
+    },
+    "desc": {
+      "en": "Watch sorting, trees and graph algorithms animate step by step.",
+      "ar": "شاهد خوارزميات الترتيب والأشجار والرسوم البيانية وهي تتحرك خطوة بخطوة."
+    }
+  },
+  {
+    "id": "leetcode",
+    "url": "https://leetcode.com/problemset/",
+    "majors": [
+      "cs"
+    ],
+    "type": "practice",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "LeetCode (free problems)",
+      "ar": "LeetCode (المسائل المجانية)"
+    },
+    "desc": {
+      "en": "Thousands of coding problems. Start with Easy ones to see if problem-solving clicks.",
+      "ar": "آلاف المسائل البرمجية. ابدأ بالسهلة لترى هل تستمتع بحل المشكلات."
+    }
+  },
+  {
+    "id": "codeforces",
+    "url": "https://codeforces.com",
+    "majors": [
+      "cs"
+    ],
+    "type": "practice",
+    "lang": "en",
+    "level": "intermediate",
+    "title": {
+      "en": "Codeforces",
+      "ar": "Codeforces"
+    },
+    "desc": {
+      "en": "Competitive programming contests every week. Great if you like racing against the clock.",
+      "ar": "مسابقات برمجة تنافسية كل أسبوع. ممتازة إن كنت تحب التحدي مع الوقت."
+    }
+  },
+  {
+    "id": "mit6006",
+    "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+    "majors": [
+      "cs"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "intermediate",
+    "title": {
+      "en": "MIT 6.006 Introduction to Algorithms",
+      "ar": "مقرر MIT للخوارزميات 6.006"
+    },
+    "desc": {
+      "en": "Full MIT lectures and notes on algorithms, free on MIT OpenCourseWare.",
+      "ar": "محاضرات وملاحظات MIT الكاملة في الخوارزميات، مجاناً على MIT OpenCourseWare."
+    }
+  },
+  {
+    "id": "cs50ai",
+    "url": "https://cs50.harvard.edu/ai/",
+    "majors": [
+      "cs"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "intermediate",
+    "title": {
+      "en": "CS50 AI with Python",
+      "ar": "CS50 للذكاء الاصطناعي بلغة Python"
+    },
+    "desc": {
+      "en": "Search, machine learning and neural networks, built in Python.",
+      "ar": "البحث وتعلم الآلة والشبكات العصبية، تطبيقاً بلغة Python."
+    }
+  },
+  {
+    "id": "kagglelearn",
+    "url": "https://www.kaggle.com/learn",
+    "majors": [
+      "cs",
+      "is"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "Kaggle Learn",
+      "ar": "Kaggle Learn"
+    },
+    "desc": {
+      "en": "Short hands-on courses in Python, pandas, SQL and machine learning, all in the browser.",
+      "ar": "دورات قصيرة وعملية في Python وpandas وSQL وتعلم الآلة، كلها في المتصفح."
+    }
+  },
+  {
+    "id": "odin",
+    "url": "https://www.theodinproject.com",
+    "majors": [
+      "it",
+      "cs"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "The Odin Project",
+      "ar": "The Odin Project"
+    },
+    "desc": {
+      "en": "A full free web development curriculum built around real projects.",
+      "ar": "منهج كامل ومجاني لتطوير الويب مبني على مشاريع حقيقية."
+    }
+  },
+  {
+    "id": "mdn",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn",
+    "majors": [
+      "it"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "MDN Learn Web Development",
+      "ar": "تعلم تطوير الويب من MDN"
+    },
+    "desc": {
+      "en": "The reference web developers actually use, with beginner tutorials for HTML, CSS and JS.",
+      "ar": "المرجع الذي يستخدمه مطورو الويب فعلاً، مع دروس للمبتدئين في HTML وCSS وJS."
+    }
+  },
+  {
+    "id": "netacad-net",
+    "url": "https://www.netacad.com/courses/networking-basics",
+    "majors": [
+      "it",
+      "cyber"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "Cisco Networking Basics",
+      "ar": "أساسيات الشبكات من Cisco"
+    },
+    "desc": {
+      "en": "Free Cisco course on how networks work, with a badge when you finish.",
+      "ar": "دورة مجانية من Cisco عن طريقة عمل الشبكات، مع شارة عند الإنهاء."
+    }
+  },
+  {
+    "id": "packettracer",
+    "url": "https://www.netacad.com/courses/getting-started-cisco-packet-tracer",
+    "majors": [
+      "it"
+    ],
+    "type": "tool",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "Cisco Packet Tracer",
+      "ar": "Cisco Packet Tracer"
+    },
+    "desc": {
+      "en": "Free network simulator. Build networks with routers and switches without owning any.",
+      "ar": "محاكي شبكات مجاني. ابنِ شبكات بالموجهات والمبدلات دون أن تملك أياً منها."
+    }
+  },
+  {
+    "id": "messer",
+    "url": "https://www.professormesser.com",
+    "majors": [
+      "it",
+      "cyber"
+    ],
+    "type": "video",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "Professor Messer",
+      "ar": "Professor Messer"
+    },
+    "desc": {
+      "en": "Complete free video courses for CompTIA A+, Network+ and Security+.",
+      "ar": "دورات فيديو مجانية كاملة لشهادات CompTIA A+ وNetwork+ وSecurity+."
+    }
+  },
+  {
+    "id": "networkchuck",
+    "url": "https://www.youtube.com/@NetworkChuck",
+    "majors": [
+      "it",
+      "cyber"
+    ],
+    "type": "video",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "NetworkChuck",
+      "ar": "NetworkChuck"
+    },
+    "desc": {
+      "en": "Fun YouTube channel on networking, Linux, cloud and hacking labs you can try at home.",
+      "ar": "قناة يوتيوب ممتعة عن الشبكات ولينكس والسحابة وتجارب اختراق يمكنك تجربتها في البيت."
+    }
+  },
+  {
+    "id": "linuxjourney",
+    "url": "https://linuxjourney.com",
+    "majors": [
+      "it",
+      "cyber"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "Linux Journey",
+      "ar": "Linux Journey"
+    },
+    "desc": {
+      "en": "Learn the Linux command line in short, friendly lessons.",
+      "ar": "تعلّم سطر أوامر لينكس في دروس قصيرة وسهلة."
+    }
+  },
+  {
+    "id": "awsskill",
+    "url": "https://skillbuilder.aws",
+    "majors": [
+      "it"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "AWS Skill Builder",
+      "ar": "AWS Skill Builder"
+    },
+    "desc": {
+      "en": "Free cloud courses including Cloud Practitioner Essentials.",
+      "ar": "دورات سحابية مجانية منها Cloud Practitioner Essentials."
+    }
+  },
+  {
+    "id": "mslearn",
+    "url": "https://learn.microsoft.com/en-us/training/",
+    "majors": [
+      "it",
+      "is"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "Microsoft Learn",
+      "ar": "Microsoft Learn"
+    },
+    "desc": {
+      "en": "Free learning paths for Azure cloud, Power BI and more, many available in Arabic.",
+      "ar": "مسارات تعلم مجانية في سحابة Azure وPower BI وغيرها، وكثير منها متوفر بالعربية."
+    }
+  },
+  {
+    "id": "lawsofux",
+    "url": "https://lawsofux.com",
+    "majors": [
+      "it",
+      "is"
+    ],
+    "type": "tool",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "Laws of UX",
+      "ar": "Laws of UX"
+    },
+    "desc": {
+      "en": "The psychology behind good interfaces, explained visually. A taste of HCI.",
+      "ar": "علم النفس وراء الواجهات الجيدة بشرح مرئي. لمحة عن التفاعل بين الإنسان والحاسب."
+    }
+  },
+  {
+    "id": "sqlbolt",
+    "url": "https://sqlbolt.com",
+    "majors": [
+      "is",
+      "it",
+      "cs"
+    ],
+    "type": "practice",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "SQLBolt",
+      "ar": "SQLBolt"
+    },
+    "desc": {
+      "en": "Interactive SQL lessons right in the browser. No setup needed.",
+      "ar": "دروس SQL تفاعلية مباشرة في المتصفح، دون أي إعداد."
+    }
+  },
+  {
+    "id": "cs50sql",
+    "url": "https://cs50.harvard.edu/sql/",
+    "majors": [
+      "is",
+      "cs"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "CS50 SQL",
+      "ar": "CS50 لقواعد البيانات SQL"
+    },
+    "desc": {
+      "en": "Harvard's free course on databases and SQL.",
+      "ar": "مقرر هارفارد المجاني عن قواعد البيانات ولغة SQL."
+    }
+  },
+  {
+    "id": "powerbi",
+    "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi",
+    "majors": [
+      "is"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "Power BI on Microsoft Learn",
+      "ar": "Power BI على Microsoft Learn"
+    },
+    "desc": {
+      "en": "Learn to turn spreadsheets into interactive business dashboards.",
+      "ar": "تعلّم تحويل الجداول إلى لوحات معلومات تفاعلية للأعمال."
+    }
+  },
+  {
+    "id": "tableau",
+    "url": "https://public.tableau.com",
+    "majors": [
+      "is"
+    ],
+    "type": "tool",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "Tableau Public",
+      "ar": "Tableau Public"
+    },
+    "desc": {
+      "en": "Free data visualization tool. Browse other people's dashboards for inspiration.",
+      "ar": "أداة مجانية لتصوير البيانات. تصفح لوحات الآخرين للإلهام."
+    }
+  },
+  {
+    "id": "kaggledata",
+    "url": "https://www.kaggle.com/datasets",
+    "majors": [
+      "is",
+      "cs"
+    ],
+    "type": "tool",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "Kaggle Datasets",
+      "ar": "مجموعات بيانات Kaggle"
+    },
+    "desc": {
+      "en": "Thousands of free real-world datasets to analyze and visualize.",
+      "ar": "آلاف مجموعات البيانات الحقيقية المجانية للتحليل والتصوير."
+    }
+  },
+  {
+    "id": "drawio",
+    "url": "https://www.drawio.com",
+    "majors": [
+      "is",
+      "it"
+    ],
+    "type": "tool",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "draw.io",
+      "ar": "draw.io"
+    },
+    "desc": {
+      "en": "Free diagram tool for flowcharts, ER diagrams and UML, the bread and butter of systems analysis.",
+      "ar": "أداة رسم مجانية للمخططات الانسيابية ومخططات الكيانات وUML، أساس تحليل النظم."
+    }
+  },
+  {
+    "id": "agilecoach",
+    "url": "https://www.atlassian.com/agile",
+    "majors": [
+      "is"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "Atlassian Agile Coach",
+      "ar": "دليل Agile من Atlassian"
+    },
+    "desc": {
+      "en": "Free guides to Agile, Scrum and Kanban, how real teams manage projects.",
+      "ar": "أدلة مجانية عن Agile وScrum وKanban، وكيف تدير الفرق الحقيقية مشاريعها."
+    }
+  },
+  {
+    "id": "thm",
+    "url": "https://tryhackme.com/free-rooms",
+    "majors": [
+      "cyber"
+    ],
+    "type": "practice",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "TryHackMe free rooms",
+      "ar": "غرف TryHackMe المجانية"
+    },
+    "desc": {
+      "en": "Guided hacking labs in your browser. Hundreds of rooms are free, start with Pre Security.",
+      "ar": "مختبرات اختراق موجهة داخل المتصفح. مئات الغرف مجانية، ابدأ بمسار Pre Security."
+    }
+  },
+  {
+    "id": "bandit",
+    "url": "https://overthewire.org/wargames/bandit/",
+    "majors": [
+      "cyber",
+      "it"
+    ],
+    "type": "practice",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "OverTheWire: Bandit",
+      "ar": "OverTheWire: Bandit"
+    },
+    "desc": {
+      "en": "A free wargame for absolute beginners. Each level teaches a Linux trick to find the next password.",
+      "ar": "لعبة مجانية للمبتدئين تماماً. كل مستوى يعلمك حيلة في لينكس لتجد كلمة مرور المستوى التالي."
+    }
+  },
+  {
+    "id": "picoctf",
+    "url": "https://picoctf.org",
+    "majors": [
+      "cyber"
+    ],
+    "type": "practice",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "picoCTF",
+      "ar": "picoCTF"
+    },
+    "desc": {
+      "en": "Carnegie Mellon's free capture-the-flag practice. Puzzles in web, crypto and forensics.",
+      "ar": "تحديات التقاط العلم المجانية من جامعة كارنيجي ميلون: ألغاز في الويب والتشفير والأدلة الجنائية."
+    }
+  },
+  {
+    "id": "cryptohack",
+    "url": "https://cryptohack.org",
+    "majors": [
+      "cyber",
+      "cs"
+    ],
+    "type": "practice",
+    "lang": "en",
+    "level": "intermediate",
+    "title": {
+      "en": "CryptoHack",
+      "ar": "CryptoHack"
+    },
+    "desc": {
+      "en": "Learn cryptography by breaking it, through free interactive challenges.",
+      "ar": "تعلّم التشفير عبر كسره، من خلال تحديات تفاعلية مجانية."
+    }
+  },
+  {
+    "id": "cyberdefenders",
+    "url": "https://cyberdefenders.org",
+    "majors": [
+      "cyber"
+    ],
+    "type": "practice",
+    "lang": "en",
+    "level": "intermediate",
+    "title": {
+      "en": "CyberDefenders",
+      "ar": "CyberDefenders"
+    },
+    "desc": {
+      "en": "Blue-team labs: investigate real incidents like a SOC analyst. Free community labs.",
+      "ar": "مختبرات الفريق الأزرق: حقق في حوادث حقيقية كمحلل مركز عمليات أمنية. مختبرات مجتمعية مجانية."
+    }
+  },
+  {
+    "id": "netacad-cyber",
+    "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+    "majors": [
+      "cyber"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "Cisco Introduction to Cybersecurity",
+      "ar": "مقدمة في الأمن السيبراني من Cisco"
+    },
+    "desc": {
+      "en": "A short free course on threats, attacks and how to protect yourself, with a badge.",
+      "ar": "دورة قصيرة مجانية عن التهديدات والهجمات وكيف تحمي نفسك، مع شارة."
+    }
+  },
+  {
+    "id": "cs50cyber",
+    "url": "https://cs50.harvard.edu/cybersecurity/",
+    "majors": [
+      "cyber"
+    ],
+    "type": "course",
+    "lang": "en",
+    "level": "beginner",
+    "title": {
+      "en": "CS50 Cybersecurity",
+      "ar": "CS50 للأمن السيبراني"
+    },
+    "desc": {
+      "en": "Harvard's free intro to securing accounts, data, systems and software.",
+      "ar": "مقدمة هارفارد المجانية في حماية الحسابات والبيانات والأنظمة والبرمجيات."
+    }
+  },
+  {
+    "id": "nca-students",
+    "url": "https://nca.gov.sa/en/cyber-training-and-qualifications/training-program/",
+    "majors": [
+      "cyber"
+    ],
+    "type": "program",
+    "lang": "ar",
+    "level": "intermediate",
+    "title": {
+      "en": "NCA training program for university students",
+      "ar": "برنامج الهيئة الوطنية للأمن السيبراني لطلاب الجامعات"
+    },
+    "desc": {
+      "en": "The National Cybersecurity Authority's program: training courses, drills and a summer camp.",
+      "ar": "برنامج الهيئة الوطنية للأمن السيبراني: دورات تدريبية وتمارين مكثفة ومعسكر صيفي."
+    }
+  }
+]

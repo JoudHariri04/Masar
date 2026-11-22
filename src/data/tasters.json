@@ -1,0 +1,266 @@
+[
+  {
+    "id": "cs-scratch",
+    "major": "cs",
+    "minutes": 90,
+    "resource": "cs50x",
+    "title": {
+      "en": "Make a tiny game in Scratch",
+      "ar": "اصنع لعبة صغيرة في Scratch"
+    },
+    "steps": {
+      "en": [
+        "Watch CS50x Lecture 0 (first hour is enough)",
+        "Open scratch.mit.edu and build a game with a score",
+        "Add one rule that makes it harder over time"
+      ],
+      "ar": [
+        "شاهد المحاضرة 0 من CS50x (تكفي الساعة الأولى)",
+        "افتح scratch.mit.edu وابنِ لعبة فيها نقاط",
+        "أضف قاعدة تجعل اللعبة أصعب مع الوقت"
+      ]
+    }
+  },
+  {
+    "id": "cs-leetcode",
+    "major": "cs",
+    "minutes": 60,
+    "resource": "leetcode",
+    "title": {
+      "en": "Solve 3 Easy coding problems",
+      "ar": "حل 3 مسائل برمجية سهلة"
+    },
+    "steps": {
+      "en": [
+        "Pick 3 Easy problems on LeetCode (try Two Sum first)",
+        "Write a solution in any language you know",
+        "Read one other solution and compare"
+      ],
+      "ar": [
+        "اختر 3 مسائل سهلة في LeetCode (ابدأ بـ Two Sum)",
+        "اكتب حلاً بأي لغة تعرفها",
+        "اقرأ حلاً آخر وقارنه بحلك"
+      ]
+    }
+  },
+  {
+    "id": "cs-visualgo",
+    "major": "cs",
+    "minutes": 45,
+    "resource": "visualgo",
+    "title": {
+      "en": "Race sorting algorithms",
+      "ar": "سابق بين خوارزميات الترتيب"
+    },
+    "steps": {
+      "en": [
+        "Open VisuAlgo's sorting page",
+        "Run Bubble Sort, then Merge Sort on the same list",
+        "Guess why one is faster before reading the explanation"
+      ],
+      "ar": [
+        "افتح صفحة الترتيب في VisuAlgo",
+        "شغّل Bubble Sort ثم Merge Sort على القائمة نفسها",
+        "خمّن لماذا إحداهما أسرع قبل قراءة الشرح"
+      ]
+    }
+  },
+  {
+    "id": "it-packet",
+    "major": "it",
+    "minutes": 90,
+    "resource": "packettracer",
+    "title": {
+      "en": "Build your first network",
+      "ar": "ابنِ أول شبكة لك"
+    },
+    "steps": {
+      "en": [
+        "Enroll in the free 'Getting Started with Cisco Packet Tracer' and install it",
+        "Connect 2 PCs through a switch and give them IP addresses",
+        "Ping one PC from the other until it works"
+      ],
+      "ar": [
+        "سجّل في دورة 'Getting Started with Cisco Packet Tracer' المجانية وثبّت البرنامج",
+        "اربط جهازين عبر مبدّل وأعطهما عناوين IP",
+        "نفّذ أمر ping من جهاز للآخر حتى ينجح"
+      ]
+    }
+  },
+  {
+    "id": "it-website",
+    "major": "it",
+    "minutes": 120,
+    "resource": "mdn",
+    "title": {
+      "en": "Publish a one-page website",
+      "ar": "انشر موقعاً من صفحة واحدة"
+    },
+    "steps": {
+      "en": [
+        "Follow MDN's 'Your first website' tutorial",
+        "Make a page about yourself with HTML and CSS",
+        "Publish it for free with GitHub Pages and share the link"
+      ],
+      "ar": [
+        "اتبع درس 'Your first website' في MDN",
+        "اصنع صفحة عن نفسك باستخدام HTML وCSS",
+        "انشرها مجاناً عبر GitHub Pages وشارك الرابط"
+      ]
+    }
+  },
+  {
+    "id": "it-linux",
+    "major": "it",
+    "minutes": 60,
+    "resource": "linuxjourney",
+    "title": {
+      "en": "Survive the command line",
+      "ar": "انجُ في سطر الأوامر"
+    },
+    "steps": {
+      "en": [
+        "Do the 'Command Line' section of Linux Journey",
+        "Practice ls, cd, mkdir, cat and grep",
+        "Create a folder structure for a pretend company"
+      ],
+      "ar": [
+        "أنهِ قسم 'Command Line' في Linux Journey",
+        "تدرّب على ls وcd وmkdir وcat وgrep",
+        "أنشئ هيكل مجلدات لشركة وهمية"
+      ]
+    }
+  },
+  {
+    "id": "is-sql",
+    "major": "is",
+    "minutes": 60,
+    "resource": "sqlbolt",
+    "title": {
+      "en": "Ask a database questions",
+      "ar": "اسأل قاعدة البيانات"
+    },
+    "steps": {
+      "en": [
+        "Complete SQLBolt lessons 1 to 6",
+        "Write a query that answers a real question, like 'top 3 movies by rating'",
+        "Explain what your query does in one sentence"
+      ],
+      "ar": [
+        "أكمل دروس SQLBolt من 1 إلى 6",
+        "اكتب استعلاماً يجيب عن سؤال حقيقي مثل 'أعلى 3 أفلام تقييماً'",
+        "اشرح ما يفعله استعلامك في جملة واحدة"
+      ]
+    }
+  },
+  {
+    "id": "is-dashboard",
+    "major": "is",
+    "minutes": 120,
+    "resource": "tableau",
+    "title": {
+      "en": "Build a mini dashboard",
+      "ar": "ابنِ لوحة معلومات صغيرة"
+    },
+    "steps": {
+      "en": [
+        "Download a small dataset from Kaggle (sales, coffee shops, anything)",
+        "Load it into Tableau Public or Power BI",
+        "Make 2 charts that answer one business question"
+      ],
+      "ar": [
+        "حمّل مجموعة بيانات صغيرة من Kaggle (مبيعات، مقاهٍ، أي شيء)",
+        "افتحها في Tableau Public أو Power BI",
+        "اصنع رسمين بيانيين يجيبان عن سؤال تجاري واحد"
+      ]
+    }
+  },
+  {
+    "id": "is-process",
+    "major": "is",
+    "minutes": 60,
+    "resource": "drawio",
+    "title": {
+      "en": "Fix a real process",
+      "ar": "حسّن إجراءً حقيقياً"
+    },
+    "steps": {
+      "en": [
+        "Pick something you've done, like registering for courses or ordering food",
+        "Draw every step as a flowchart in draw.io",
+        "Circle the slowest step and suggest how a system could fix it"
+      ],
+      "ar": [
+        "اختر شيئاً جرّبته مثل تسجيل المقررات أو طلب الطعام",
+        "ارسم كل خطوة كمخطط انسيابي في draw.io",
+        "حدد أبطأ خطوة واقترح كيف يمكن لنظام أن يحسنها"
+      ]
+    }
+  },
+  {
+    "id": "cyber-bandit",
+    "major": "cyber",
+    "minutes": 90,
+    "resource": "bandit",
+    "title": {
+      "en": "Beat Bandit levels 0 to 5",
+      "ar": "تجاوز مستويات Bandit من 0 إلى 5"
+    },
+    "steps": {
+      "en": [
+        "Read the Bandit level 0 page",
+        "Connect with SSH using the login bandit0",
+        "Find each password hidden on the server to reach level 5"
+      ],
+      "ar": [
+        "اقرأ صفحة المستوى 0 في Bandit",
+        "اتصل عبر SSH باسم المستخدم bandit0",
+        "ابحث عن كلمة المرور المخفية في الخادم في كل مستوى حتى تصل للمستوى 5"
+      ]
+    }
+  },
+  {
+    "id": "cyber-pico",
+    "major": "cyber",
+    "minutes": 60,
+    "resource": "picoctf",
+    "title": {
+      "en": "Capture your first 3 flags",
+      "ar": "التقط أول 3 أعلام"
+    },
+    "steps": {
+      "en": [
+        "Make a free picoCTF account and open the practice gym",
+        "Filter by 'General Skills' and solve 3 challenges",
+        "Try one 'Cryptography' challenge for fun"
+      ],
+      "ar": [
+        "أنشئ حساباً مجانياً في picoCTF وافتح قسم التدريب",
+        "اختر 'General Skills' وحل 3 تحديات",
+        "جرّب تحدياً واحداً في 'Cryptography' للمتعة"
+      ]
+    }
+  },
+  {
+    "id": "cyber-thm",
+    "major": "cyber",
+    "minutes": 60,
+    "resource": "thm",
+    "title": {
+      "en": "Hack a pretend bank (legally)",
+      "ar": "اخترق بنكاً وهمياً (بشكل قانوني)"
+    },
+    "steps": {
+      "en": [
+        "Create a free TryHackMe account",
+        "Open the free 'Offensive Security Intro' room",
+        "Follow the steps to find the hidden page and finish the room"
+      ],
+      "ar": [
+        "أنشئ حساباً مجانياً في TryHackMe",
+        "افتح غرفة 'Offensive Security Intro' المجانية",
+        "اتبع الخطوات لتجد الصفحة المخفية وتُنهي الغرفة"
+      ]
+    }
+  }
+]
