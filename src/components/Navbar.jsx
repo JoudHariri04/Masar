@@ -1,6 +1,7 @@
 import { Link } from 'react-router';
 import { useAuth } from '../contexts/AuthContext';
 import { useLanguage } from '../contexts/LanguageContext';
+import ThemeToggle from './ThemeToggle';
 
 const text = {
   en: { majors: 'Majors', quiz: 'Quiz', resources: 'Resources', login: 'Log in', profile: 'Profile', other: 'عربي' },
@@ -14,13 +15,16 @@ export default function Navbar() {
 
   return (
     <nav className="navbar">
-      <Link to="/" className="logo">Masar | مسار</Link>
+      <Link to="/" className="logo"><img src="/favicon.svg" alt="Masar logo" /><span>Masar | مسار</span></Link>
       <div className="nav-links">
         <Link to="/majors">{t.majors}</Link>
         <Link to="/quiz">{t.quiz}</Link>
         <Link to="/resources">{t.resources}</Link>
         {user ? <Link to="/profile">{t.profile}</Link> : <Link to="/login">{t.login}</Link>}
-        <button className="btn" onClick={toggleLang}>{t.other}</button>
+        <div className="nav-controls">
+          <ThemeToggle />
+          <button type="button" className="btn language-toggle" onClick={toggleLang}>{t.other}</button>
+        </div>
       </div>
     </nav>
   );

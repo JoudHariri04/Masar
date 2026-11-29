@@ -3,9 +3,9 @@ import { useLanguage } from '../contexts/LanguageContext';
 
 const text = {
   en: {
-    small: 'For first-year FCIT students · KAU',
-    title: 'Welcome to FCIT. Let\'s find your major.',
-    intro: 'Soon you will choose one of four majors: Computer Science, Information Technology, Information Systems or Cybersecurity. Masar helps you choose with confidence instead of guessing.',
+    small: 'Your journey into the world of technology starts here',
+    title: 'Where will tech take you? Let\'s find out!',
+    intro: 'Four majors, each opening the door to a different world of ideas and opportunities. Explore Computer Science, Information Technology, Information Systems, and Cybersecurity. Discover what each field has to offer and find the one that matches your interests and passion.',
     start: 'Explore the majors',
     quiz: 'Take the quiz',
     howTitle: 'How it works',
@@ -17,13 +17,13 @@ const text = {
     facts: [
       ['1985', 'CS department opened at KAU'],
       ['2006', 'FCIT became its own faculty'],
-      ['4', 'departments (Cybersecurity is the newest)']
+      ['4', 'departments']
     ]
   },
   ar: {
-    small: 'لطلاب السنة الأولى في كلية الحاسبات · جامعة الملك عبدالعزيز',
-    title: 'أهلاً بك في كلية الحاسبات. لنجد تخصصك.',
-    intro: 'قريباً ستختار تخصصاً من أربعة: علوم الحاسبات أو تقنية المعلومات أو نظم المعلومات أو الأمن السيبراني. مسار يساعدك على الاختيار بثقة بدلاً من التخمين.',
+    small: "رحلتك في عالم التقنية تبدأ من هنا",
+    title: "عالم التقنية واسع... وين مكانك فيه؟",
+    intro: "أمامك أربعة تخصصات، ولكل واحد منها عالم مختلف من الأفكار والفرص. تعرّفي على علوم الحاسبات، وتقنية المعلومات، ونظم المعلومات، والأمن السيبراني، واكتشفي المجال الأقرب لاهتماماتك وشغفك.",
     start: 'استكشف التخصصات',
     quiz: 'ابدأ الاختبار',
     howTitle: 'كيف يعمل',
@@ -35,7 +35,7 @@ const text = {
     facts: [
       ['1985', 'افتتاح قسم علوم الحاسبات في الجامعة'],
       ['2006', 'أصبحت الحاسبات كلية مستقلة'],
-      ['4', 'أقسام، أحدثها الأمن السيبراني']
+      ['4', 'أقسام']
     ]
   }
 };
@@ -46,13 +46,27 @@ export default function Welcome() {
 
   return (
     <div className="page">
-      <section className="hero">
-        <p className="label">{t.small}</p>
-        <h1>{t.title}</h1>
-        <p className="lead">{t.intro}</p>
-        <div className="buttons">
-          <Link to="/majors" className="btn btn-main">{t.start}</Link>
-          <Link to="/quiz" className="btn">{t.quiz}</Link>
+      <section className="hero hero-with-mascot">
+        <div className="hero-layout">
+          <div className="hero-visual" aria-hidden="true">
+            <div className="mascot-speech">{lang === 'ar' ? 'مرحباً بك في مسار' : 'Welcome to Masar!'}</div>
+            <img
+              className="masar-mascot"
+              src="/masar-robot.png"
+              alt=""
+              fetchPriority="high"
+            />
+          </div>
+
+          <div className="hero-copy" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+            <p className="label">{t.small}</p>
+            <h1>{t.title}</h1>
+            <p className="lead">{t.intro}</p>
+            <div className="buttons">
+              <Link to="/majors" className="btn btn-main">{t.start}</Link>
+              <Link to="/quiz" className="btn">{t.quiz}</Link>
+            </div>
+          </div>
         </div>
       </section>
 
