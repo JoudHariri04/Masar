@@ -76,7 +76,9 @@ and [kau.edu.sa](https://kau.edu.sa/faculty/en/cis/programs).
 ## Team
 | Name | Role |
 |---|---|
-|  Rama Alzhrani    | Frontend |
+|  Renad Alqahtani  | Frontend |
 |  Reem Almalki     | Frontend |
-|  Renad Alqahtani  | Backend  |
+|  Rama Alzhrani    | Backend  |
 |  Joud Hariri      | Backend  |
+
+
